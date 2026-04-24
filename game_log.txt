@@ -1,0 +1,3 @@
+Thời gian: 27.52s | Số lượt sai còn lại: 4
+Thời gian: 7.27s | Số lượt sai còn lại: 5
+Thời gian: 36.42s | Số lượt sai còn lại: 0
